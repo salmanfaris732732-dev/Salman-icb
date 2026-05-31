@@ -1,2 +1,10 @@
-# Salman-icb
-I am ceo of Icobo Group,  we are trading and manufacturing and sourcing, recycling matels, plastics, paper, woods , and other items globally supplying and sourcing 
+Hi, I’m Salman Faris.
+
+I’m Ceo of ICOBO Group, focused on global materials trading,
+metal recycling, circular supply chains, and AI-powered business systems.
+
+Current focus:
+- SmartCycle: recycled metals and circular alloy supply
+- OmniWorks: intelligent logistics and operations
+- Mantle: virgin raw materials and ores
+- AI tools for sourcing, supplier management, market intelligence, and automation 

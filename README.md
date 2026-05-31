@@ -1,6 +1,6 @@
 Hi, I’m Salman Faris.
 
-I’m Ceo of ICOBO Group, focused on global materials trading,
+I’m CEO of ICOBO Group, focused on global materials trading,
 metal recycling, circular supply chains, and AI-powered business systems.
 
 Current focus:
